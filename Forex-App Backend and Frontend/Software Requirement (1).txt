@@ -1,0 +1,181 @@
+Software Requirement 
+Specifications
+For NatWest Forex-App
+By
+Divya Rastogi
+Parul Sharma
+Shobha Rawat
+
+Content
+1. Introduction
+1.1. Problem Statement
+1.2. Purpose
+1.3. Scope
+
+2. Overall Description
+2.1. Product Perspective
+2.2. Product Functions
+2.3. User characteristics
+
+3. Requirements
+3.1. Functional Requirements
+3.2. Non-Functional Requirements
+
+4. Tools and Tech
+4.1. Front-End Technologies
+4.2. Back-End Technologies
+4.3 Database
+4.4 Security
+4.5 APIs
+
+Project Name : NatWest Forex-App
+We build and offer easy-to-use products and services that bridge digital and physical 
+borders to give customers choice, security, and reliability, no matter where 
+they are, simplifying and empowering their financial lives.
+
+
+1.1
+We will Design a  multi-currency transfer app which will allows users to maintain separate accounts 
+in different national currencies. This tool is useful for people who frequently remit money or 
+receive transfers from abroad. It enables them to pay for online purchases, fund peer-to-peer
+ payments, and track payment history in multiple currencies. This For-ex app will allow the users for 
+Spot Cash in Forex of their choice of location for purchase / payments for certain local services such
+ as Medicines, Cinema, Malls, and Food & Beverages and/or for self and spouse.
+
+
+
+1.2 Purpose:
+
+The purpose of the Forex-App will be to enabling users to efficiently send money across 
+different currencies and international borders. It will allow users to convert one currency
+ into another at competitive exchange rates to support an exchange rate.Users will can send 
+money to individuals or businesses in different countries, making it useful for cross-border 
+transactions, such as paying suppliers, sending remittances, or funding overseas accounts.
+ It will have a user-friendly interface, making it easy to initiate transfers, track transactions,
+ and manage multiple currencies from one platform. It will offer faster transfer times compared 
+to traditional banking methods. So it will, simplify and streamline the process of sending money
+ across borders while providing cost-effective, efficient, and secure financial services to users
+ dealing with various currencies. 
+
+
+1.3 Scope:
+
+The NatWest for-ex app will serve various purposes and addresses the needs of different users,
+ as this provides option to transfer between same and multi-currency based on the customers.  
+It will provide a real-time exchange rate information which is crucial, as users need to know 
+the current rates when transferring money. The app will have an intuitive interface that makes 
+it easy for users to initiate and track transactions.
+
+
+1. Introduction
+2.1. Product Perspective
+The NatWest For-ex App is designed and developed with keeping the user in mind so that it’s easy to use 
+and users find it accessible, attractive and reliable. It has the required security to protect 
+sensitive financial information and prevent fraud and unauthorized transactions. The NatWest For-ex App 
+has used advanced and future ready technologies that can handle an increasing number of users and 
+transactions as the user base grows. The App would be accessible via multiple platforms such as
+web, mobile, and other devices.
+
+
+
+2.2. Product Functions
+As it’s a multicurrency exchange app the base function of the application Users can convert one currency into 
+another at the prevailing exchange rate. The app provides real-time exchange rate information to help users make
+ informed currency exchange decisions. The App is fast and Ensuring secure and encrypted transactions to
+ protect user data and financial informationsecure to pay and transfers within couple of seconds. 
+It will be available on mobile devices for convenient use on the go.  
+
+
+
+2.3 User characteristics
+There would different users of the application or webpage: -
+1.) Customers: - who would be using the App for their transfers.
+2.) Merchants: - To accept the transfers and offer their services.
+3.) Financial Services: - Various Banks can provide some of their services on the platform
+4.) Partners: - To promote their products and services.
+
+
+2. Overall Description
+
+3.1. Functional Requirements
+Register & Login: User should be able to Register and login to the System in order 
+to use the services, needs to provide below details.
+A: Full Name
+B: Mobile number
+C: Address
+D: Email Address
+E: Create an account number
+F: Password
+G: Confirm Password
+H: Country
+
+
+Add money: Should be able to transfer funds to other countries.
+Convert Forex: Should be able convert to different currencies.
+Payment: Should be able to make payment for the services. 
+
+3.2. Non-Functional Requirements
+a. The Application should be Responsive on all the devices and should have great 
+user experience. 
+b. This needs to have separate front end and back-end.
+c. The App needs to interact with SQL database for relevant data processing.
+3. Requirements
+d. The App needs to support JWT token based authentication while logging in and 
+then only services can be accessed.
+
+
+4.1. Front-End Technologies
+a) HTML, CSS, JS
+b) Bootstrap and MUI for Designing
+c) React JS
+4.2. Back-End Technologies
+a) Spring Boot – Used to create all the micro services used in this 
+Project
+b) Rest API 
+4.3 Database
+MySQL – We have used MySQL Database to store the data of the users who will 
+register to use the wallet services
+For wallet only below 2 details required 
+A: Existing email of the registered user
+B: balance which user will add 
+4.4 Security
+4. Tools & Tech
+a. JWT Token – Created the JWT token in the backend and used that
+token to authenticate the users in the frontend.
+b. The token was stored in the local storage of browser.
+4.5 APIs
+API for Foreign Exchange – we have used one external Api to implement the feature 
+related to forex.
+Flow of Application / Services
+User journey:
+1. User Registration-Registration micro service in the backend
+2. User to be able to login –login micro service in the backend along with secure jwt
+token based login
+3. SQL database used –to store registration details and fetch login information
+4. Micro services in the backend for App functionality.
+5. Multiple below services to be added in homepage-user can view after login
+A. App provides real-time exchange rate information to help users make informed currency exchange decisions
+B. The app keeps a record of past currency exchanges and money transfers for reference.
+C. Convert Foreign currency- Forex service apilayer Api used
+D. Access to customer support for assistance with transactions or inquiries.
+E. The app should be available on mobile devices for convenient use on the go.
+6. Choose any above mentioned service.
+7. Proceed to Transfer/check currency rate/ Payment Methods/Transaction History
+8. Address of customer and summary of the currency transfer.  
+9. Choose a Payment option- Wallet balance to be used. 
+10.Make transfer (Transfer confirmation ).
+
+User Registration and Login Journey Diagram Representation
+Service Journey after user successfully logged in
+Our Backend services structure for:
+User registration, Rest template (database link with 
+wallet) & Secure JWT token login 
+Backend service structure for:
+Add logged in user details to wallet database
+Logic for fetch the balance 
+Add the balance &
+Deduct the balance
+Discovery service created for the service status-up/down:
+SQL DATABSE diagram re-presentation
+Spring Boot service explanation via diagram
+Thank you
